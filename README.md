@@ -12,14 +12,24 @@
 ---
 ## Relato da atividade
 
-Nome do aluno e seu link do linkedin e github
+**Aluno:** [Rafaela Rebeca](https://github.com/RafaelaRebeca)
+**GitHub:** [RafaelaRebeca](https://github.com/RafaelaRebeca)
+**LinkedIn:** [Rafaela Lima](https://www.linkedin.com/in/rafaela-lima-67aa10455/)
 
 ### Frontend mobile no navegador
 
-> Publica aqui o print da aplicação react native no navegador
+[Captura da aplicação no navegador](./screenshots/browser.png)
 
 ### Frontend mobile no celular
 
-> Publica aqui o print da aplicação react native no celular
+[Captura da aplicação no celular](./screenshots/mobile.png)
+
+### Executando o aplicativo
+
+```bash
+cd web
+npm install
+npm run web
+```
 
 ---
