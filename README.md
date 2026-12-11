@@ -18,11 +18,11 @@
 
 ### Frontend mobile no navegador
 
-[Captura da aplicação no navegador](./screenshots/browser.png)
+![Captura da aplicação no navegador](./screenshots/browser.png)
 
 ### Frontend mobile no celular
 
-[Captura da aplicação no celular](./screenshots/mobile.png)
+![Captura da aplicação no celular](./screenshots/mobile.png)
 
 ### Executando o aplicativo
 
